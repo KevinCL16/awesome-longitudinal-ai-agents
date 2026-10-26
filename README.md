@@ -40,6 +40,7 @@ This list maps research on that longitudinal dimension: persistent experience, e
 
 - [Agent Workflow Memory](https://proceedings.mlr.press/v267/wang25bx.html) — Wang et al., ICML 2025. Retrieves reusable workflow knowledge from earlier successful executions.
 - [Procedural Graphs: Self-Evolving Execution Structures for LLM Agents](https://arxiv.org/abs/2609.09153) — Lu et al., arXiv 2026. Encodes procedural knowledge as an editable execution graph that is refined from successful and failed trajectories under held-out validation.
+- [Subgoal-aware Memory Graph for GUI Agent](https://arxiv.org/abs/2610.31307) — Luo et al., arXiv 2026. Distills earlier GUI trajectories into reusable subgoal-level graph memories that can be merged, extended, and retrieved to guide later tasks.
 - [Reflexion](https://arxiv.org/abs/2303.11366) — Shinn et al., arXiv 2023. Converts verbal feedback from failed episodes into subsequent action guidance.
 - [ExpeL](https://doi.org/10.1609/aaai.v38i17.29936) — Zhao et al., AAAI 2024. Extracts reusable experiential knowledge from trajectories.
 - [Voyager](https://arxiv.org/abs/2305.16291) — Wang et al., arXiv 2023. Builds an ever-growing executable skill library in an open-ended environment.
@@ -123,6 +124,7 @@ This list maps research on that longitudinal dimension: persistent experience, e
 - [Teaching Humans When to Defer to a Classifier via Exemplars](https://ojs.aaai.org/index.php/AAAI/article/view/20475) — Mozannar, Satyanarayan, and Sontag, AAAI 2022. Uses examples to shape people's future deferral decisions.
 - [Learning to Defer in Congested Systems](https://arxiv.org/abs/2402.12237) — Lykouris and Weng, arXiv 2024. Models deferral when shared human capacity is limited.
 - [Requesting Expert Reasoning](https://arxiv.org/abs/2602.22546) — Wang, He, and Lu, arXiv 2026. Learns when to seek collaborative expert intervention.
+- [Asking Less, Adapting Better: Feedback-Efficient Test-Time Adaptation for Vision-and-Language Navigation](https://arxiv.org/abs/2610.30643) — Wang et al., arXiv 2026. Selects informative actions for binary human feedback and updates the navigation policy at those steps for continued adaptation.
 - [Learning User Preferences through Interaction for Long-Term Collaboration](https://arxiv.org/abs/2601.02702) — Mehri et al., arXiv 2026. Infers preference models over multi-session interaction.
 - [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245) — Shen and Tamkin, arXiv 2026. Analyzes how AI assistance changes human skill development.
 
