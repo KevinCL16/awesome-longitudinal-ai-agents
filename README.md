@@ -96,6 +96,7 @@ This list maps research on that longitudinal dimension: persistent experience, e
 - [Agent Lightning](https://arxiv.org/abs/2508.03680) — Luo et al., arXiv 2025. Provides reinforcement-learning infrastructure for training heterogeneous agents.
 - [SkillOS](https://arxiv.org/abs/2605.06614) — Ouyang et al., arXiv 2026. Learns to curate skills for a self-evolving agent.
 - [Continual Harness: Online Adaptation for Self-Improving Foundation Agents](https://arxiv.org/abs/2605.09998) — Karten et al., arXiv 2026. Rewrites prompts, sub-agents, skills, and memory online from past trajectory data without resetting the environment.
+- [Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation](https://arxiv.org/abs/2607.08938) — Yang et al., arXiv 2026. Uses failure trajectories to revise instructions, tools, and control loops, then tests the selected harness on held-out instances of each task.
 - [FLEX: Continuous Agent Evolution via Forward Learning from Experience](https://arxiv.org/abs/2511.06449) — Cai et al., arXiv 2025. Converts successful and failed episodes into structured reusable experience and studies scaling and transfer across later tasks and agents.
 - [Learning to Continually Learn via Meta-learning Agentic Memory Designs](https://arxiv.org/abs/2602.07755) — Xiong et al., arXiv 2026. Meta-learns memory schemas, retrieval, and update mechanisms from sequential experience so the agent can improve how it learns over time.
 
@@ -112,6 +113,7 @@ This list maps research on that longitudinal dimension: persistent experience, e
 ## Human–AI Adaptation
 
 - [Agentic Evolution: From Self-Improving Agents to Co-Evolving Human–AI Systems](https://www.microsoft.com/en-us/research/publication/agentic-evolution-from-self-improving-agents-to-co-evolving-human-ai-systems/) — Microsoft Research, 2026. Frames human feedback as endogenous to long-run agent evolution and studies co-evolving human–AI systems in which interaction can change the human evaluator as well as the agent.
+- [Align AI to Dynamic Human-AI Workflows](https://arxiv.org/abs/2607.14240) — Chen et al., arXiv 2026, perspective. Models how prior exchanges shape both collaborators’ actions and the value of later decisions, including when to seek clarification or express uncertainty.
 - [SARI](https://doi.org/10.1145/3651994) — Jonnavittula, Mehta, and Losey, *ACM THRI* 2024. Studies shared autonomy across repeated human–robot interaction.
 - [Updates in Human-AI Teams](https://doi.org/10.1609/aaai.v33i01.33012429) — Bansal et al., AAAI 2019. Examines the performance–compatibility tradeoff as teams update.
 - [Human–Robot Mutual Adaptation in Shared Autonomy](https://doi.org/10.1145/2909824.3020252) — Nikolaidis et al., HRI 2017. Learns human preferences and adapts robot assistance jointly.
@@ -126,13 +128,19 @@ This list maps research on that longitudinal dimension: persistent experience, e
 - [Requesting Expert Reasoning](https://arxiv.org/abs/2602.22546) — Wang, He, and Lu, arXiv 2026. Learns when to seek collaborative expert intervention.
 - [Asking Less, Adapting Better: Feedback-Efficient Test-Time Adaptation for Vision-and-Language Navigation](https://arxiv.org/abs/2610.30643) — Wang et al., arXiv 2026. Selects informative actions for binary human feedback and updates the navigation policy at those steps for continued adaptation.
 - [Learning User Preferences through Interaction for Long-Term Collaboration](https://arxiv.org/abs/2601.02702) — Mehri et al., arXiv 2026. Infers preference models over multi-session interaction.
+- [Efficient Test-Time Adaptation through Human-Agent Interaction](https://arxiv.org/abs/2609.04141) — Wang et al., arXiv 2026. Uses interactions across sessions to refine a user-specific rubric and adapt agent context or model weights for later writing and visual creation tasks.
 - [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245) — Shen and Tamkin, arXiv 2026. Analyzes how AI assistance changes human skill development.
+- [What Should We Engineer in Prompts? Training Humans in Requirement-Driven LLM Use](https://doi.org/10.1145/3731756) — Ma et al., *ACM TOCHI* 2025. Finds that novices who practice specifying requirements with LLM feedback improve more on new prompting tasks than those who receive conventional prompt-engineering training.
+- [Not Everyone Wins with LLMs: Behavioral Patterns and Pedagogical Implications for AI Literacy in Programmatic Data Science](https://doi.org/10.1145/3772318.3791283) — Ma, Koedinger, and Wu, CHI 2026. Tracks students across data-analysis assignments and finds that prompting improves after classroom instruction and additional practice while evaluating AI output remains difficult.
+- [How to Teach Programming in the AI Era? Using LLMs as a Teachable Agent for Debugging](https://doi.org/10.1007/978-3-031-64302-6_19) — Ma et al., AIED 2024. Students practice diagnosing bugs by teaching an LLM agent and score higher on a subsequent debugging assessment.
+- [Practice Less, Explain More: LLM-Supported Self-Explanation Improves Explanation Quality on Transfer Problems in Calculus](https://doi.org/10.1007/978-3-032-29763-1_42) — Chen et al., AIED 2026. Learners who practice open-ended self-explanation with LLM feedback give better explanations on transfer problems with insufficient information, with no significant overall post-test advantage.
 
 ## Evaluation, Surveys & Frontier Systems
 
 - [Self-Improving Agents in the Era of Experience: A Survey of Self- to Meta-Evolution](https://openreview.net/forum?id=IUltZSgLMm) — Jiang et al., OpenReview Archive 2026. Surveys self-improving agents from experience-driven component updates to meta-evolution.
 - [StreamBench](https://proceedings.neurips.cc/paper_files/paper/2024/hash/c189915371c4474fe9789be3728113fc-Abstract-Datasets_and_Benchmarks_Track.html) — Wu et al., NeurIPS 2024. Benchmarks continuous improvement in language agents.
 - [PATH-Bench](https://arxiv.org/abs/2608.01149) — Yang et al., arXiv 2026. Evaluates lifelong agents on path-dependent task histories.
+- [SWE-WhatIf: Simulating Real Users of Coding Agents from Recorded Session](https://arxiv.org/abs/2611.21095) — Kim, Wu, and Kim, arXiv 2026. Reconstructs user intent and acceptance criteria from recorded sessions so simulated users can respond to different actions by replacement coding agents.
 - [AgentCL](https://arxiv.org/abs/2606.02461) — Shu et al., arXiv 2026. Proposes rigorous evaluation for continual learning in language agents.
 - [ContinualSkillBench](https://arxiv.org/abs/2608.03874) — Guan et al., arXiv 2026. Tests whether agents truly develop durable capabilities.
 - [Do Agent Optimizers Compound?](https://arxiv.org/abs/2607.14004) — Wang, Kattakinda, and Feizi, RELAI technical report 2026. Evaluates continual improvement on Terminal-Bench 2.0.
