@@ -170,6 +170,7 @@ This list maps research on that longitudinal dimension: persistent experience, e
 - [Harness Design for Long-Running Application Development](https://www.anthropic.com/engineering/harness-design-long-running-apps) — Rajasekaran, Anthropic engineering report 2026. Describes context, state, and environment patterns for long-running tasks.
 - [Measuring AI Agent Autonomy in Practice](https://www.anthropic.com/research/measuring-agent-autonomy) — McCain et al., Anthropic research report 2026. Reports empirical observations of agent autonomy in practice.
 - [Conjecture Machines](https://deepmind.google/public-policy/conjecture-machines-ai-agents-and-the-new-validation-bottleneck-in-science/) — Wallace et al., Google DeepMind policy perspective 2026. Argues that agent-generated hypotheses shift scientific validation workloads.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 ## Foundations
 
 - [A Behavioral Model of Rational Choice](https://www.jstor.org/stable/1884852) — Simon, *Quarterly Journal of Economics* 1955. Establishes satisficing under bounded rationality.
